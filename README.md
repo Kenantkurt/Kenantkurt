@@ -5,7 +5,7 @@
 I turn raw data into decisions people can trust: funnel and retention analysis, A/B tests with a clear ship or no-ship call, and clean, tested data models. I check the data before anyone relies on it.
 
 ### ⭐ Featured project
-**[E-commerce Funnel and Retention Analysis](https://github.com/Kenantkurt/ecommerce-funnel-pipeline)** · Databricks, SQL, PySpark, Delta Lake
+**[E-commerce Funnel and Retention Analysis](https://github.com/Kenantkurt/ecommerce-funnel-pipeline)** · Databricks, SQL, PySpark, Delta Lake, Tableau · **[📈 Live dashboard](https://public.tableau.com/app/profile/kenan.kurt/viz/ecommerce_dashboard_17959011017170/Dashboard1)**
 - 233 million real e-commerce events from 10 million users, one business question: where do we lose customers?
 - Cleaned the data first (380,454 duplicates removed; 40-46% of top brands' events had a wrong category, so I used brand and price instead), then built 8 gold tables in SQL.
 - Answer: mostly before the cart. In January buyers fell 28% while visitors fell only 4%. Ended with two A/B tests to run next, each with a guardrail metric.
@@ -21,7 +21,7 @@ I turn raw data into decisions people can trust: funnel and retention analysis, 
 | [Flight Delay ELT Pipeline](https://github.com/Kenantkurt/end-to-end-flight-delay-pipeline) | Ingestion, dbt models and daily Airflow orchestration on 20M+ flight records | Airflow, dbt, BigQuery, Docker |
 
 ### 🛠 Tools
-**SQL** (every day) · **Python** (pandas, PySpark) · **Power BI** (DAX) · Looker Studio · Excel · **Databricks** and Delta Lake · BigQuery · dbt · Airflow · Git and GitHub Actions
+**SQL** (every day) · **Python** (pandas, PySpark) · **Power BI** (DAX) · **Tableau** · Looker Studio · Excel · **Databricks** and Delta Lake · BigQuery · dbt · Airflow · Git and GitHub Actions
 
 Preparing for the **Databricks Certified Data Engineer Associate** exam (early 2027).
 
