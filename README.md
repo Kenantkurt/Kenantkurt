@@ -14,7 +14,6 @@ I build data pipelines and turn raw data into tables people can trust, from inge
 ### 📊 More projects
 | Project | What it shows | Stack |
 |---|---|---|
-| [Flight Delay ELT Pipeline](https://github.com/Kenantkurt/end-to-end-flight-delay-pipeline) | Ingestion, dbt models and daily Airflow orchestration on 20M+ flight records | Airflow, dbt, BigQuery, Docker |
 | [PySpark Data Cleaning](https://github.com/Kenantkurt/databricks-pyspark-data-cleaning) | 15 cleaning pipelines on real datasets, every decision documented with counts | PySpark, Databricks, pytest, CI |
 | [dbt Analytics Pipeline](https://github.com/Kenantkurt/gz-dbt-repository) | Staging and mart models with data quality tests for operational and financial KPIs | dbt, BigQuery, SQL |
 | [A/B Testing Portfolio](https://github.com/Kenantkurt/ab-tests) | Two experiments end to end: z-tests, Welch t-tests, confidence intervals, ship / no-ship | Python, SciPy, statsmodels |
